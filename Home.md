@@ -1,0 +1,4 @@
+Welcome to the ModelMine wiki!
+
+
+The ModelMine helps you to search for model-based repositories (.uml, .xmi, etc.). For example, you can search for .uml based repositories. The option is not integrated into Advanced Search in GitHub Website. Also, Think of it the way, you want to search a repository that has language: Java and repository has model files(.uml or .xmi etc), then this app will help you to find those repositories. Just like searching on GitHub, you sometimes want to see a few pages of search results so that you can find the item that best meets your needs. To satisfy that need, the ModelMine provides the best result based on search criteria.
